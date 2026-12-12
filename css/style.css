@@ -133,7 +133,7 @@ li {
 }
 form {
   background-color: #e8f4fb;
-  padding: 25-x;
+  padding: 25px;
   border-radius: 8px;
   max-width: 700px;
   margin-top: 20px;
@@ -146,7 +146,7 @@ form button {
 }
 form table {
   margin-top: 15px;
-  font-weigth: bold;
+  font-weight: bold;
   color: #003151;
 }
 form input,
